@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CoronelBurgos-C1</string>
+    <string name="title_activity_segunda_clase">SegundaClase</string>
+    <string name="drawer_open">Abrir menú</string>
+    <string name="drawer_close">Cerrar menú</string>
+    <string name="title_activity_inicio_activity.kt">InicioActivity.kt</string>
+    <string name="title_activity_inicio">InicioActivity</string>
+    <string name="title_activity_config">ConfigActivity</string>
+</resources>

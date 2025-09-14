@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A5D5E5"
+    android:padding="24dp"
+    android:gravity="center"
+    android:layout_gravity="center">
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Datos recibidos"
+        android:textSize="20sp"
+        android:textColor="#0D47A1"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp" />
+    <Button
+        android:id="@+id/btnBuscarGoogle"
+        style="@style/BotonesAzulitosuwu"
+        android:text="Buscar en Google">
+    </Button>
+
+    <Button
+        android:id="@+id/btnEnviarReporte"
+        style="@style/BotonesAzulitosuwu"
+        android:text="Enviar reporte" />
+
+
+    <Button
+        android:id="@+id/btnRegresarMenu"
+        style="@style/BotonesAzulitosuwu"
+        android:text="Volver">
+    </Button>
+</LinearLayout>
